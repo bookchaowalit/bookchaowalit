@@ -194,7 +194,7 @@ Working across **software engineering, data, AI, and digital growth** — connec
   <a href="https://dev.to/bookchaowalit">
     <img alt="dev.to" src="https://img.shields.io/badge/dev.to-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white" />
   </a>
-  <a href="https://fastwork.co/user/bookchao">
+  <a href="https://fastwork.co/user/bookchaowalit">
     <img alt="Fastwork" src="https://img.shields.io/badge/Fastwork-22c55e?style=for-the-badge&logoColor=white" />
   </a>
   <a href="https://www.upwork.com/freelancers/~01bb8b7612ad1fd8bc">
