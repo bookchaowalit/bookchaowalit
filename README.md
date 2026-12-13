@@ -197,6 +197,15 @@ Working across **software engineering, data, AI, and digital growth** — connec
   <a href="https://fastwork.co/user/bookchaowalit">
     <img alt="Fastwork" src="https://img.shields.io/badge/Fastwork-22c55e?style=for-the-badge&logoColor=white" />
   </a>
+  <a href="https://www.facebook.com/profile.php?id=61590089473279">
+    <img alt="Facebook" src="https://img.shields.io/badge/Facebook-1877f2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.tiktok.com/@bookchaowalit">
+    <img alt="TikTok" src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/bookchaowalit_/">
+    <img alt="Instagram" src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
   <a href="https://www.upwork.com/freelancers/~01bb8b7612ad1fd8bc">
     <img alt="Upwork" src="https://img.shields.io/badge/Upwork-6fda44?style=for-the-badge&logo=upwork&logoColor=white" />
   </a>
