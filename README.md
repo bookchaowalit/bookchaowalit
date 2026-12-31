@@ -98,16 +98,16 @@ Working across **software engineering, data, AI, and digital growth** — connec
 | project | description | stack |
 |:--------|:------------|:------|
 | 🏠 [Property Analyzer](https://real-estate.bookchaowalit.com) | Thai property investment analyzer with rental yield & REIT comparisons | Next.js · TypeScript |
-| 🌾 [Smart Farming Guide](https://agriculture.bookchaowalit.com) | Agricultural knowledge platform with crop management & permaculture tools | Next.js · TypeScript |
+| 🌾 [Smart Farming Guide](https://farming.bookchaowalit.com) | Seasonal crop fieldbook with bed diagrams & visit plans, on sample data | Next.js · TypeScript |
 | 📈 [BookTrading](https://booktrading.bookchaowalit.com) | Crypto & stock trading platform with multi-signal alpha engine & grid bots | Go · Python · Docker |
-| 📊 [BookMarketing](https://bookmarketing.bookchaowalit.com) | Marketing automation with SEO tracking & multi-channel campaign management | Next.js · TypeScript |
+| 📊 [BookMarketing](https://marketing.bookchaowalit.com) | Editorial campaign desk for a book launch, on sample data | Next.js · TypeScript |
 | 💬 [Chat Playground](https://chat-playground.bookchaowalit.com) | Experiment with different AI chat models | Next.js · TypeScript |
 | 🤖 [MCP Integration Server](https://github.com/bookchaowalit/platform-mcp-aggregator) | Custom MCP server bridging 15+ services — Cloudflare, Vercel, Notion & more | TypeScript |
 | 🛠️ [Solo Empire CLI](https://github.com/bookchaowalit/platform-ops-cli) | Python CLI tools powering the personal OS — automation, backups & more | Python |
 | 📚 [BookReading](https://github.com/bookchaowalit-website/content-bookreading) | Novel/manga reader with AI-assisted Chinese→Thai translation and terminology memory | Next.js · Go · FastAPI |
 | 🕹️ [Book Arcade](https://github.com/bookchaowalit-game/games-game-collection-web) | Twelve small browser games built in public, each with unit-tested rules | Next.js · TypeScript |
 | 📟 [AI Usage Display](https://github.com/bookchaowalit-ai/platform-ai-usage-display) | ESP32 desk display for AI plan quota, fed by a small self-hosted backend | TypeScript · ESP32 |
-| 📱 [Portfolio App](https://apps.apple.com/app/chaowalit-greepoke-portfolio) | Native mobile portfolio app · App Store & Google Play | Flutter · Dart |
+| 📱 [Portfolio App](https://github.com/bookchaowalit-website/portfolio-site-mobile) | Cross-platform mobile portfolio app · source code | Flutter · Dart |
 
 [→ View All Projects](https://bookchaowalit.com/en/projects)
 

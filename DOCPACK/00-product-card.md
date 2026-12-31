@@ -36,7 +36,7 @@ owner: Product owner (Book Dev)
 | Tests | 0 ไฟล์ |
 | CI | 0 workflow |
 | Deploy config | ไม่มี |
-| Live URL | https://agriculture.bookchaowalit.com, https://bookmarketing.bookchaowalit.com, https://booktrading.bookchaowalit.com, https://chat-playground.bookchaowalit.com, https://github-stats-extended.vercel.app/api, https://real-estate.bookchaowalit.com |
+| Live URL | https://farming.bookchaowalit.com, https://marketing.bookchaowalit.com, https://booktrading.bookchaowalit.com, https://chat-playground.bookchaowalit.com, https://github-stats-extended.vercel.app/api, https://real-estate.bookchaowalit.com |
 | README | 210 บรรทัด (`who i am`) |
 | โครงสร้างซ้ำ (template family) | 1 repo ที่มี structure signature เดียวกัน |
 
